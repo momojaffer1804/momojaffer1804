@@ -10,7 +10,7 @@
 ![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat&logo=openai&logoColor=white)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-jaffer-hussin-614674315)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=white)](#)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/WSlEWkokBX/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/momojaffer1804)
 
 </div>
@@ -25,20 +25,20 @@ I build complete machine learning projects, from raw data to a trained, evaluate
 
 ### Projects
 
-**Cognify**
+**Cognify :**
 An Alzheimer's disease risk assessment tool trained on clinical data.
 - Handled class imbalance using SMOTE
 - Built and tuned the core classifier with XGBoost
 - Used SHAP to explain individual predictions instead of treating the model as a black box
 - Deployed as an interactive Streamlit app for real time use
 
-**Artifact**
+**Artifact :**
 A PyTorch based vision model that classifies real images against AI generated ones.
 - Built a baseline CNN, then improved it with transfer learning on ResNet18
 - Ran a dedicated generalization gap test on images from generators the model never saw during training, to check if it actually learned the underlying signal or just memorized one generator's artifacts
 - Tracked every experiment and metric with Weights and Biases
 
-**Zomato EDA**
+**Zomato EDA :**
 A structured exploratory analysis of the Zomato restaurants dataset.
 - Cleaned and restructured messy real world data
 - Investigated trends in cuisine, pricing, and ratings across cities
